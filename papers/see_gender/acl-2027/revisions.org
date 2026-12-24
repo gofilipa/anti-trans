@@ -1,0 +1,348 @@
+* revisions
+** places to publish
+- [ ] StereACuLt: https://aclanthology.org/volumes/2026.stereacult-1/
+- [ ] GeBNLP: https://gebnlp-workshop.github.io/
+- [ ] WOAH: https://aclanthology.org/events/woah-2026/
+- [ ] ACL
+
+** strengths
+- addresses an excellent and needed topic: gender, social theory, NLP,
+  - NLP systems increasingly shape how gendered categories and social
+    identities are represented, measured, and reproduced in
+    computational research.
+  - raises important questions about how gender-related concepts are
+    represented and operationalized in NLP research.
+- The discussion in Section 2 is thoughtful and shows a good
+  understanding of the existing literature.
+- a promising interdisciplinary contribution, with the main changes as
+  feasible
+  - Overall, the topic and interdisciplinary ambition are valuable, and
+    the paper should provide a basis for very interesting future work.
+- close readings raise potentially useful questions about rhetorical
+  context, gendered visibility, and community knowledge
+
+** weakenesses
+*** opening
+The opening sentence seems to commit the authors to the belief that
+gender is something that must be defined, which I think is open to
+debate. If that is not the authors’ belief, I wonder if this phrase
+could be changed to acknowledge that popular discourse implies an
+urgent need to define gender?
+
+The sentence beginning “this backlash…” could do a little more to
+spell out why it is important to consider the wider political context,
+not just anti-trans rhetoric.
+*** overall coherence is unclear
+The relationship among the strands is not sufficiently established. It
+moves among:
+- claims about gender bias in NLP,
+- political discourse,
+- three evaluation frameworks,
+- possible changes to training data.
+
+*** research question & contribution unclear
+- Manuscript does not clearly state the question guiding the close
+  readings, what the comparison is intended to show, or what distinct
+  contribution it makes beyond applying a Trans Studies lens to three
+  existing approaches
+- lack of a clear research question means the reasoning is difficult
+  to follow, and the examples do not establish the broader claims
+  being made.
+- the reader needs a clearer account of how each observation bears on
+  the paper’s central argument and question.
+
+*** paper fit for NLP audience
+- The paper reads more like a theory-informed review or conceptual
+  essay than a standard empirical or technical NLP contribution. May
+  be better suited for an interdisciplinary journal or a gender
+  studies venue that explicitly welcomes work applying social theory
+  to NLP concepts.
+
+*** evaluation not original enough
+- Reads too much like a summary of prior work rather than a review
+  that clearly develops the author’s own original evaluation.
+
+*** disconnect between the theoretical discussion and the empirical analysis sections
+- how do the two analytical considerations guide the readings?
+- TIDE framework is most weakly described. The reader is given a much
+  clearer picture of how the EQUITBL and TANGO are operationalized.
+- Section 4 does not yet seem to fully build on the theoretical
+  framework introduced in Sections 3 and 2.
+  - the argument at the end of 4.1 a little hard to follow. Currently
+    I read it like it equates the desire for others’ gender expression
+    to “match” genitalia with the desire to express a certain gender,
+    in that they both can be interpreted as discriminatory, but I’m
+    not sure this holds for the second excerpt.
+  - section 4.1 claims that based on the evaluation of TIDE: "The
+    ironic tone of the first sample suggests that reducing gender to
+    biological markers would be discriminatory, while the second
+    sample suggests that gender expression, and the desire to attain a
+    certain kind of expression, is not discriminatory." Exactly what
+    part of the data points to this? Wasn't the first sample tagged as
+    not transphobic? Are these two passages enough to make such claims
+    about the framework?
+  - at the end of 4.3, the authors point out that models can reflect
+    an invisible dominant identity of white, straight, cisgender,
+    male. While this finding is important, how does this connect back
+    to constructs of gender that this methodology aim to explore? What
+    does this mean as we think about comparing internal vs. behavioral
+    notions of identity?
+  - Similarly, the end of 4.3 ends with a commentary on identity
+    self-disclosure - how does this connect back to the central
+    thesis?
+- how the interpretations connect to the central argument.
+
+*** discussion section needs deeper analysis
+What future steps should be taken to develop better frameworks for
+this area?
+
+Did not establish how the claims in the findings were extracted from
+the data nor how they connected back to the research questions of this
+work.
+
+*** recommendations need qualification
+- The proposal to increase physical descriptions of all gendered
+  subjects in training data is presented as a direction for bias
+  mitigation, but the paper does not show that this intervention would
+  reduce bias or explain how it could be implemented responsibly. More
+  description could intensify categorization, surveillance, or
+  normative assumptions, so the discussion should also further
+  consider whose descriptions, categories, and interests a strategy
+  like “fighting bias with bias” would serve.
+- If this is a specific recommendation to AI model developers to
+  create finetuning datasets which involve physical descriptions of
+  all identities, how might this be achieved (collecting more data,
+  perturbing existing data)? How might fighting bias with bias look in
+  the context of addressing transphobia and related gender bias?
+- Provide concrete recommendations to those developing harm evaluation
+  frameworks/ resources, based on the insights from the close
+  readings.
+- Adding a “through-line” related to how to improve current bias work
+  would help to scaffold the different sections together nicely.
+  
+*** close reading not well supported
+- Three focal papers are not connected.
+- Limited detail about what “close reading” entails
+- The preamble to the methods is vague, without citations or enough
+  detailed explanation as to what "close reading" means.
+** recommended revisions
+*** introduction
+**** first sentence
+Move current first sentence to "Defining Gender?"
+- The opening sentence seems to commit the authors to the belief that
+  gender is something that must be defined, which I think is open to
+  debate. If that is not the authors’ belief, I wonder if this phrase
+  could be changed to acknowledge that popular discourse implies an
+  urgent need to define gender?
+- The sentence beginning “this backlash…” could do a little more to
+  spell out why it is important to consider the wider political
+  context, just anti-trans rhetoric.
+
+NLP systems increasingly shape how gendered categories and social
+identities are represented, measured, and reproduced in computational
+research.
+
+
+**** provisional order of points:
+- problem statement: how does gender representation factor into gender
+  bias detection in NLP?
+- overview current work on representation in gender bias evaluation
+  methods NLP
+- statement of how this departs from that work
+- explicit statement of motivation: interdisciplinary
+- explicit statement of primary contribution of the paper: recommendations
+  
+**** clarify/mobilize claims about gender ID vs expression in the introduction
+- better establish the differences between gender as internal
+  identification as opposed to a behavioral and expressive phenomena.
+  - Are these definitions at odds? Can gender be constructed as both
+    simultaneously?
+  - Without understanding how these definitions interplay, claims such
+    as "if gender is conceived as an external phenomena, it will be
+    easier to make visible those who are non-conforming to gender
+    norms" more situated.
+  - This could be more clearly established, perhaps as an explicitly
+    stated hypothesis or research question.
+*** theoretical framework
+**** theoretical grounding of trans studes
+- how do the accounts of gender as identification and gender as
+  expression relate, can they operate together?
+- Make the value of “making all genders visible” explicit (rather than
+  assumed). Why is external expression better or more stable?
+- It is unclear how view of gender as ID weakens trans rights, and if
+  so, how behavioral and expressive notions of gender challenge this.
+  - Surely, these are also "ever-shifting" phenomena? Or do the
+    authors, and prior literature, posit that these characteristics
+    are more stable than internally felt experiences of gender?
+- Discuss risks: how could increased visibility, description, or
+  classification expose people to scrutiny, harm, or increased
+  surveillance?
+  - Why would external expression be less open to political
+    weaponization?
+- The discussion of Butler and Amin does not establish that this
+  ‘external’ framing represents the field of Trans Studies more
+  broadly (it doesn’t). Reckon with that tension.
+- The example of gay men is true, but confusing as grounding: Gay men
+  who present normatively have higher social status than those who are
+  more feminized. But doesn't this very example then indicate that
+  behavioral and expressive characteristics reinforce normativity as
+  well?
+  - While I don't think the claims are necessarily wrong, they do not
+    currently provide enough logic, making the big leaps in the
+    writing hard to follow.
+*** lit review of bias in NLP: add alterntives
+- This section argues that bias research focuses too much on gender
+  representation is equal and interchangeable. However, no alternative
+  is offered.
+  - what representation should bias account for? It is also unclear
+    how this connects back to the central work of how gender is
+    constructed. While these ideas can connect, the section does not
+    do enough to draw that connection for the reader.
+*** close reading / methodology
+**** explicitly state the question guiding the close readings
+To make the reasoning easier to follow.
+
+RQ: /how does gender representation factor into gender bias detection
+in NLP?/
+**** cite or more thoroughly explain what close reading means
+**** explain how the first half influenced the close reading of these frameworks beyond the two elements provided.
+- how do the two analytical considerations guide the readings?
+- address distinct contribution close reading makes beyond applying a Trans Studies lens
+**** explain methodological choices and approach
+How the three focal papers are connected?
+
+How do their data choices, modeling approaches, and
+operationalizations of gender align with or depart from existing
+gender studies perspectives?
+
+Address specific tasks for the frameworks (eg. Sentence completion,
+question answering, quantitative coding, transphobia detection,
+generated narratives, pronoun resolution, etc.) and models.
+- ambiguity is particularly apparent in the EQUITBL discussion, where
+  claims about refusals move between the model, its outputs, and the
+  framework.
+
+Address what specific models and outputs are being discussed in each
+instance.
+
+**** address how each observation bears on the paper’s central argument and question
+How the interpretations connect to the central argument?
+**** DONE enhance description of TIDEs
+CLOSED: [2026-12-23 Wed 14:28]
+The reader is given a much clearer picture of how the EQUITBL and
+ANGO are operationalized.
+**** DONE clarify points in Section 4
+CLOSED: [2026-12-23 Wed 14:27]
+- does not yet seem to fully build on the theoretical framework
+  introduced in Sections 3 and 2.
+  - the argument at the end of 4.1 is hard to follow. Currently I read
+    it like it equates the desire for others’ gender expression to
+    “match” genitalia with the desire to express a certain gender, in
+    that they both can be interpreted as discriminatory, but I’m not
+    sure this holds for the second excerpt.
+  - section 4.1 claims that based on the evaluation of TIDE: "The
+    ironic tone of the first sample suggests that reducing gender to
+    biological markers would be discriminatory, while the second
+    sample suggests that gender expression, and the desire to attain a
+    certain kind of expression, is not discriminatory."
+    - Exactly what part of the data points to this? Wasn't the first
+      sample tagged as not transphobic?
+    - Are these two passages enough to make such claims about the
+      framework?
+  - at the end of 4.3, the authors point out that models can reflect
+    an invisible dominant identity of white, straight, cisgender,
+    male.
+    - While this finding is important, how does this connect back to
+      constructs of gender that this methodology aim to explore? What
+      does this mean as we think about comparing internal vs.
+      behavioral notions of identity?
+  - Similarly, the end of 4.3 ends with a commentary on identity
+    self-disclosure - how does this connect back to the central
+    thesis?
+*** discussion & recommendations
+**** add subsections: rhetorical context, gendered visibility, and community knowledge
+**** develop the paper's original evaluation
+Currently reads too much like a summary of prior work
+**** explicitly link how findings are extracted from close reading
+how the claims in the findings were extracted from the data nor how
+they connected back to the research questions of this work.
+**** expand recommendations
+- Generally, what future steps should be taken to develop better
+  frameworks for this area?
+- How specifically does increasing physical representation reduce
+  bias?
+- Provide concrete recommendations to those developing harm evaluation
+  frameworks/ resources, based on the insights from the close
+  readings.
+  - Outline a specific recommendation to AI model developers to create
+    finetuning datasets which involve physical descriptions of all
+    identities, (by collecting more data, perturbing existing data,
+    etc.).
+- How could increasing physical representation be implemented
+  responsibly?
+  - More description could intensify categorization, surveillance, or
+    normative assumptions, so the discussion should also further
+    consider whose descriptions, categories, and interests a strategy
+    like “fighting bias with bias” would serve.
+  - address how fighting bias with bias might look in the context of
+    addressing transphobia and related gender bias?
+
+*** limitations
+- Future work should include additional frameworks to cover a more
+  diverse set, otherwise decent paper.
+  
+*** OVERALL: strengthen coherence between sections
+First sentences of each section is explicit about how it fits into the
+larger whole.
+
+Sections:
+- claims about gender bias in NLP,
+- political discourse,
+- three evaluation frameworks,
+- possible changes to training data.
+  
+*** typos
+missing citations e.g. on page 3.
+
+Line 34 - male sex?
+
+Line 35 - There’s some debate around using designated not assigned for
+non-intersex people, something to consider
+
+Line 103 - missing quotation mark?
+
+Line 198 - dominant genders?
+
+Line 209 - citation for claim that masculine men have prominence
+
+Line 420 - (22) → [22]
+** plan:
+** bank
+*** TIDEs analysis
+\subsection{Framework 1: TIDEs}
+The first bias detection framework is called Transphobia Identification in Digital Environments, or TIDEs, developed by Lameiro et al. \citep{lameiro:2025}. TIDEs comprises a dataset and a language model that detects trans bias in language. Building from the framework of a “trans technology,” a “technology that addresses the unique needs and challenges faced by trans people and communities” \citep{haimson:2025}, this project draws from trans expertise for the data labelling work. The researchers aimed to create a dataset representing varied forms of transphobia, in particular, forms that are relatively more difficult to detect, like “TERFism”, i.e., “trans exclusionary radical feminism”, which identify as feminist despite negating the rights of trans women and girls. 
+
+The data labelling takes into account not only the content of the sample, but also its tone and perspective. The careful data labelling work is aided by a detailed coding schema, which distinguishes between various kinds of transphobia, such as “misgendering”, “medical”, and “dogwhistles”, among others \citep{lameiro:2025}. This approach demonstrates that detecting transphobia requires attention not only to the content of the samples but also to cultural and rhetorical cues contained in language. For example, the following text is labelled as “not transphobic”, despite appearing to represent a transphobic point of view on the surface:
+\begin{quote}
+Hey guys, I just wanted to get your opinion on this:
+
+Whenever I meet someone I really quickly try to establish whether or not they have a dick, I don’t just restrict this to potential sexual partners I mean everyone I meet. It just seems super important you know? Like how am I supposed to sleep at night unless I catalogue everyone’s genitalia?
+
+(…) but here is the thing: people look at me like I’m crazy for asking! What the hell is up with that? I even had one girl tell me I was a totally creep!
+
+Does this stuff happen to you?
+
+/ok transjerkers I’m done for a little while, fuck it’s nice to vent
+\end{quote}
+Detecting this post correctly as “not transphobic” relies on recognizing its irony which, though suggested through its tone of enforced sincerity, is only confirmed at the end, with the assertion that “it’s nice to vent”. Additionally, the reference to “transjerkers”, an in-group moniker for a trans-dominated subreddit that emphasizes parody, also offers a clue to those who are already familiar with this online community. Therefore, the only hints that this text is not transphobic may be missed by those who lack the in-group cultural knowledge and language cues.
+
+Contrast this example with one using a similar tone for a serious request. This post, which is also drawn from reddit, asks for advice on gender presentation:
+\begin{quote}
+Hey! I’m going through some gender experimentation, so I’d like to tap into masculinity for awhile(usually I identify as just pure androgynous, but I struggle with pulling that off). So, to begin with, I’ll try to master visual/behavioral androgyny first. I have long hair but don’t want to cut it(a lot of manly men have long hair anyway), so how could I fix it up to look more masculine? Also, how could I dress more masculine-like? I don’t have a very manly looking body shape, but I’d like to dress to give the illusion of one. Basically, any and all advice on how to appear androgynous/masculine is appreciated.
+\end{quote}
+The difference between this and the previous sample has to do with the rhetorical context. While the previous sample is written as parody, this one likely represents a serious request. The necessity of data labelers with insider knowledge thus becomes paramount.
+
+Both of these samples also show how language related to physical aspects of gender presentation is prone to being read as discrimination. Despite their different valences, one ironic and the other genuine, both samples associate gender with physical presentation: in the first, there is a reference to genitalia, and in the second, references to gendered hair and dress. The ironic tone of the first sample suggests that reducing gender to biological markers would be discriminatory, while the second sample suggests that gender expression, and the desire to attain a certain kind of expression, is not discriminatory. 
+
+
+

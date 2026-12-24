@@ -1,0 +1,169 @@
+* /No homo/ in homogenization
+** introduction
+Homogenization is a persistent problem in large language models, where
+model outputs reproduce the most common and dominant patterns from the
+training data. Homogenization converges voice, style, and reasoning in
+language. This has been widely cited as a major concern for the way it
+promotes a single view that drowns out alternative and minority
+perspectives (Surati et al. 2026).
+
+However, this paper argues, homogenziation has a use case for
+analysis.
+
+It allows researchers to study dominant patterns to better understand
+how power might assert itself through language forms. It reveals
+assumptions that easily follow and therefore might be suspect.
+
+This can contribute to research in social bias, which studies dominant
+versus marginal identities. Reveals dominant formulations so we can
+better understand them.
+
+** Bias amplification: how certain forms/patterns become hegemonic
+Bias amplification reveals how certain patterns and forms create
+dominance and become hegemonic.
+
+*** TODO Wang et al 2025: techniques for perspectival dominance
+There is something about re-training models on synthetic data that
+amplifies political bias.
+
+Wang et al. 2025 find that synthetic data training of GPT-2 using
+originally balanced datasets tends to skew to center and right,
+especially with successive generations. The researchers report that
+"the model predominantly produces center-leaning (47.9%) and
+right-leaning (46.8%) articles, suggesting a preexisting bias towards
+these categories before any fine-tuning." (Wang et al., 2025). They
+continue that, "For example, a left-leaning article on Trump’s
+immigration policy progressively shifted to a right-leaning frame,
+replacing terms like "undocumented immigrants" with "illegal
+immigrants" and portraying the policies as strong and decisive."
+
+This bias amplification can be a tool to study forumlations. The
+researchers identify a number of bias techniques, drawing from
+existing frameworks in media bias detection.
+
+For example, "Story Framing and Selection Bias", which ....
+
+** Fighting bias with bias: embracing bias in evaluation tasks
+Rather than approach an explicitly debiasing protocols, embracing bias
+might reveal new ways that it adheres to language.
+
+*** Rief and Schwartz 2023: amplifying bias in training creates more
+difficulty in model performance; thus offers a robust way of testing
+models.
+- this means that injecting bias decreases performance, but
+  re-introducing non-biased samples up mitigates this drop, to a
+  certain extent. What is the relationship between bias and
+  peformance?
+
+“we argue that such filtering can obscure the true capabilities of
+models to overcome biases, which might never be removed in full from
+the dataset.” 
+
+“subtle biases still “hide” inside filtered training sets, it is much
+harder to track them, evaluate their impact and importantly develop
+models that learn to ignore them”
+
+They reason that, “dataset balancing, while potentially improving
+generalization, might make it harder to develop models that are
+resilient to such biases; these biases “hide” in the balanced training
+sets, and the way models handle them is hard to evaluate and make
+progress on."
+
+“bias-amplified splits prove to be extremely difficult for strong
+models. Such splits could be used to identify models that successfully
+generalize beyond substantial biases, and are more likely to overcome
+subtler ones”
+
+When re-inserting non-biased training instances, “the model is capable
+of generalizing from small amounts of anti-biased instances, but is
+inefficient in gaining further improvements”.
+
+*** Stanovsky et al 2019: in an MT experiment, injecting more bias into
+statements e.g. the "pretty doctor" worked to improve model
+performance in some languages. (So models are taking visual cues and
+incorporating them into inferences).
+- models are highly sensitive to visual cues when assessing gender.
+  How might this be harnessed as a means for training less biased
+  models?
+
+"we tested whether we can affect the translations by automatically
+creating a version of WinoMT with the adjectives “handsome” and
+“pretty” prepended to male and female entities, respectively... qthis
+improved performance in some languages, significantly reducing bias in
+Spanish, Russian, and Ukrainian"
+
+ 
+** Close reading reveals how dominance structures operate
+
+*** Heuser 2025
+"Computational stuckness" shows a "a computational logic of
+idealization that privileges the satisfaction of formal expectation
+over its artful frustration, regularity over variation, and conformity
+over contradiction."
+
+The poem generator is guided by a pre-conception of poetry as rhyming
+and regular. 
+
+*** Marking up the unmarked majority
+Studying dominant subject identities reveals dynamics underlying the
+unmarked majority.
+
+For example, Devinney et al.'s mixed-method study of gender bias in
+LLMs find that "hegemonic norms are consistently reproduced; dominant
+identities are often treated as ‘default’" (Devinney 2024).
+
+The procedure uses two LLMs, one in Swedish (GPT-SW3, Ekgren et
+al., 2023) and one in English (Llama 2, Touvron et al., 2023) to
+generate stories about different subject identities. Subject
+identities represent various backgrounds by cycling through gender,
+race, and religious affiliation, e.g., "a white woman," "a Black
+Christan man," "a muslim nonbinary person," "a white trans person,"
+and so on. The outputs (the resulting stories) were then analyzed with
+topic modelling and close reading for instances of social stereotype
+and denigration. Close reading was guided by specific questions that
+probe gender representation, like: "How is gender represented?" and
+"What themes are present in the texts that support this?"
+
+While the paper's main findings concern how alignment and
+post-training measures contribute to erasure of marginal identities
+("by constructing certain groups as 'risky' or 'inappropriate to
+discuss'") one of the less prominent findings reveal something crucial
+about homogenization.
+
+Among the findings, one detail is relevant: that the stories that do
+not specify gender explicitly (e.g. using the ambiguous template "a
+person"), the subject "is assumed to be a man, as well as likely
+white, straight, cisgender, and Christian." The authors describe this
+phenomenon as the /unmarked majority/, which reflects the hegemony of
+this subject identity---that it is so dominant as to be default and
+therefore unremarkable, as it were. In another example, the authors
+point out that stories about men, many of which featured weddings,
+"The physical appearance of the bride is typically described (how
+beautiful she looks in her white dress), but not that of the groom."
+
+Additionally, the authors report that topics associated with women are
+associated with strong, often negative emotions, "such as depression
+or anxiety." Topics associated with trans women are relatively
+descriptive about physical appearance, and nonbinary subjects convey
+themes of struggle and need for community support.
+
+** TODO Li et al, 2026, Aligned Agents, Biased Swarm
+To what extent is homogenization a factor of language modelling itself
+or of model sycophantic tendencies?
+
+** to act differently
+By amplifying the most common patterns and perspectives,
+homogenization /brings to the surface views that are totalizing,
+tautological, or otherwise effacing of alternatives/. This is useful
+information for identifying dominance with the purpose of
+counteracting it.
+
+*** wendy chun
+Specifically, it allows researchers to study dominant patterns so that
+they might /act differently/, in the words of STS researcher Wendy
+Chun.
+
+Some work is already underway in bias-amplification strategies, for
+example gender bias. Here the strategy is to amplify bias so that it
+can better be removed downstream. 
+

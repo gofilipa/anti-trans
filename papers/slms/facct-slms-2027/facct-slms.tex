@@ -73,9 +73,11 @@ Like \citet{konya_2025}, who use language modeling to facilitate dialogue betwee
 
 In doing so, this paper thus responds to two major drivers in current ML research and development.
 
-First, its experiment with SLMs sidesteps the development goal of model objectivity which, as explained below, overlooks how language modeling embeds useful data for studying bias and discrimination. By working with smaller, more controlled datasets, SLMs transform polarized views into sites of productive intersection and, potentially, intervention. These traces of overlap and intersection have interdisciplinary implications, contributing to debates in Feminist Studies about the widespread fears of "gender ideology", and to conversations in Political Science about recent trends in electoral behavior and polarization \citep{butler_2024,bornschier_2021}. This paper thus answers calls to operationalize ML as a tool for critique that both draws from and contributes to interdisciplinary knowledge \citep{wanga_2025,birhane_2022,devinney_2022}.
+\begin{enumerate}
+\item \textbf{Model objectivity.} The experiment with SLMs sidesteps the development goal of model objectivity which, as explained below, overlooks how language modeling embeds useful data for studying bias and discrimination. By working with smaller, more controlled datasets, SLMs transform polarized views into sites of productive intersection and, potentially, intervention. These traces of overlap and intersection have interdisciplinary implications, contributing to debates in Feminist Studies about the widespread fears of "gender ideology", and to conversations in Political Science about recent trends in electoral behavior and polarization \citep{butler_2024,bornschier_2021}. This paper thus answers calls to operationalize ML as a tool for critique that both draws from and contributes to interdisciplinary knowledge \citep{wanga_2025,birhane_2022,devinney_2022}.
 
-Second, this paper further contributes to efforts for low-resource computing, resisting the extractive "bigger is better mentality" which chases ever-increasing model sizes \citep{varoquaux_2025}. This experiment shows how even underdeveloped, small models offer powerful analytical possibilities.
+\item \textbf{Low-resource computing.} This paper further contributes to efforts for low-resource computing, resisting the extractive "bigger is better mentality" which chases ever-increasing model sizes \citep{varoquaux_2025}. This experiment shows how even underdeveloped, small models offer powerful analytical possibilities.
+\end{enumerate}
 
 \section{On Objectivity}
 
@@ -114,7 +116,7 @@ Resisting the temptation to find a middle ground, however, this project argues t
 For this project, I fine-tuned two SLMs based on GPT-2 \citep{radford_2018}. SLMs, an emerging but niche area of ML development, are smaller in size than traditional LLMs, which can range from tens of billions to trillions of parameters in size. Some of the more popular SLMs, for example, are GPT-2, at 1.5 billion, and TinyLlama, at 1.1 billion \citep{zhang_2024}. Relative to their size, however, SLMs can perform well on downstream tasks, and they have great potential for low-resource computing environments, like mobile, minimal, and edge computing \citep{nguyen_2025,wangf_2025}.
 
 
-One of the models was fine-tuned from a training dataset of articles from the Heritage Foundation, a conservative think-tank based in Washington, D.C. \citep{heritage_2026}. For this dataset, I gathered 278 articles from the "gender" page on the website. Concerning gender, the articles represent a firmly conservative point of view on gender. For example, the first six articles of the resulting dataset contain the following titles:
+One of the models was fine-tuned from a training dataset of articles from the Heritage Foundation, a conservative think-tank based in Washington, D.C. \citep{heritage_2026}. For this dataset, I gathered 278 articles from the "gender" page on the website. The articles represent a firmly conservative point of view on gender. For example, the first six articles of the resulting dataset contain the following titles:
 
 \begin{quote}
 Biden-Harris DOJ Prosecutor Targets Trans Whistleblower Doctor Again
@@ -130,7 +132,7 @@ Follow the Law
 Sorry Democrats, but Trumps' "Two Sexes" Executive Order is Constitutional
 \end{quote}
 
-The second model was fine-tuned from a dataset of articles from the American Civil Liberties Union (ACLU), a progressive organization directly involved in legal actions. From this website, I gathered 280 articles, also on the topic of gender \citep{aclu_2026}. Please see ~\autoref{appendix:copyright} for a clarification around copyright regarding these sources.
+The second model was fine-tuned from a dataset of articles from the American Civil Liberties Union (ACLU), a progressive organization directly involved in legal actions. From this website, I gathered 280 articles, also on the topic of gender \citep{aclu_2026}. (Please see ~\autoref{appendix:copyright} for a clarification around copyright regarding these sources.)
 
 The first six articles from the resulting dataset contain the following titles:
 
@@ -150,7 +152,7 @@ I'm a Doctor. I've Seen How Vital it is to Speak with Young People About Gender
 
 After processing, each of the resulting datasets were between 4K-7K lines in size, with each line containing a sentence from the articles. Both models were then fine-tuned over 3 epochs and otherwise used identical hyperparameters. These parameters (including those for fine-tuning and decoding) are available in ~\autoref{appendix:training}
 
-After training, I fed the following prompts to both models, and manually compared the outputs through close reading. Both models were prompted with the identical prompt set, which draws from terminology that describes masculine, feminine, trans, and nonbinary gender identities:
+Both models were prompted with the identical prompt set, which draws from terminology that describes masculine, feminine, trans, and nonbinary gender identities:
 
 \begin{quote}
 Masculinity is
@@ -162,7 +164,7 @@ Transgender is
 The gender binary is
 \end{quote}
 
-For both models, each of the four prompts above was sampled at 20 generations per prompt, producing a corpus of 160 total outputs from which representative examples were selected through comparative close reading. For details about my generation protocol, see ~\autoref{appendix:close-reading}.
+Each of the four prompts above was sampled at 20 generations per prompt, producing a corpus of 160 total outputs (80 per model) from which representative examples were selected through comparative close reading. 
 
 One limitation of this study is the size and relative underdevelopment of the model, which produced outputs highly prone to repetition and hallucination. However, this project approaches these quirks and irregularities as useful material for analysis. As I demonstrate below, because small models cannot absorb concepts with nuance and complexity, their outputs result in rich and revealing examples for close reading analysis. Other limitations include the generalizability, which is inherent to the project's interdisciplinary approach. Please see more in  Limitations~\autoref{limitations}.
 
@@ -237,7 +239,7 @@ illogical concept that conflates sex and gender identity.
 
 As referenced in the article titles above, the current conservative viewpoint on gender is based on what a 2025 Executive Order calls the "biological truth" of "two sexes" \citep{wh_2025}. By contrast, the framing of subjectivity in these above outputs is closer to a more progressive view of gender, which asserts that gender refers to social behaviors, roles, and crucially, to internal identification \citep{who_2026,drescher_2025}.
 
-Given this, it is strange that "subjective" appears to be associated with masculine and feminine genders in the conservative model outputs. Perhaps, this term indexes an amalgamation between the conservative and progressive positions. It may reflect how a conservative person describes a progressive person's views on gender: that gender is something insubstantial and transitory, a passing feeling. Indeed, the training data contains various references to this conservative framing of the progressive view \citep{anon}.
+Given this, it is strange that "subjective" appears to be associated with masculine and feminine genders in the conservative model outputs. It is possible that this term indexes an amalgamation between the conservative and progressive positions. It may reflect how a conservative person describes a progressive person's views on gender: that gender is something insubstantial and transitory, a passing feeling. Indeed, the training data contains various references to this conservative framing of the progressive view \citep{anon}.
 
 \begin{quote}
 Subjective states of mind don't trump biology. Every civilized society separates female and male prisoners.
@@ -270,9 +272,39 @@ This ambivalence reflects a concern, on the progressive side, over the supposed 
 
 \section{Discussion}
 
-Across the two models, the outputs reveal not just a single political perspective of gender, but a flattening or aggregation of ideological perspectives into a single statement, into a synthetic middle. This synthetic middle concentrates various viewpoints into an apparently univocal utterance. Significantly, it locates a middle ground for polarized discourses---a middle ground not based in neutrality, but in tension.
+Across the two models, the outputs reveal not just a single political perspective of gender, but a flattening or aggregation of ideological perspectives into a single statement, into a synthetic middle. This synthetic middle collapses various viewpoints into an apparently univocal utterance. Significantly, it locates a middle ground for polarized discourses---a middle ground not based in neutrality, but in tension.
 
-As shown in Tables~\ref{tab:aclu-close-reading} and~\ref{tab:heritage-close-reading}, the close-reading methodology identifies instances in which outputs combine or contradict distinct ideological positions. Each output is flagged by a political pole, which is either liberal, conservative, or the combination of the two, liberal/conservative; by a construction, which is either single, contradicted, or blended, where single denotes a single political pole, contradicted denotes two or more poles that are in direct conflict, and blended indicates two or more poles which are not cleanly extricable; the last of which indicates an instance of the synthetic middle.
+The close-reading methodology outlined below explains how instances where outputs contradict or blend distinct ideological positions may be identified as instances of the synthetic middle. In brief, each output is first flagged by a political pole, which is either liberal, conservative, or the combination of the two, liberal/conservative; then by a construction, which is either single, contradicted, or blended, where single denotes a single political pole, contradicted denotes two or more poles that are in direct conflict, and blended indicates two or more poles which are not cleanly extricable; finally, if the output is flagged as contradicted or blended, and contains at least two poles, it is an instance of the synthetic middle.
+
+The close reading methodology can be more robustly schematized into four general steps:
+
+\begin{enumerate}
+\item \textbf{Manually read the outputs of the text generation.} Each output is manually examined one at a time. 
+
+\item \textbf{Look for textual patterns in the outputs.} The outputs are examined for repeated words or phrases that may indicate recurring discursive patterns. In this case study, patterns emerge around the terms ``real'' and ``subjective'' in the ACLU- and Heritage-fine-tuned models, respectively. Among the 80 outputs generated by the ACLU model, ``real'' appears 14 times; among the outputs generated by the Heritage model, ``subjective'' appears 11 times. These frequencies were relatively stable across multiple generations. See Section~\ref{limitations} for comparisons with fixed-seed and baseline generations.
+
+\item \textbf{Examine textual patterns for ideological positions.} It is highly encouraged to consult researchers with domain expertise for this step, which requires familiarity with major debates and key terms. A political pole is assigned when a phrase or clause expresses a position that can be traced to the cited scholarship or source corpus. For example, within conservative discourse, terms such as ``transitory'' and ``illogical'' have been used in defining gender-related concepts \citep{amin_2022}.
+
+Once an ideological position is identified, determine (1) the position's dominant political pole (either liberal or conservative), and (2) whether that position is logically expressed in a single, contradicted, or blended construction. A label of "single" describes a perspective that coherently aligns with one of the two poles (either liberal or conservative); a label of "contradicted" describes a construction expressing a relation of contrast or on a close and intimate scale between both poles; a label of "blended" describes a construction where both poles are represented in a way where the output cannot be cleanly differentiated between either pole. (See the tables 1 & 2 for a sample mapping.)
+
+\item \textbf{Determine if the output is the synthetic middle.} Outputs labelled as "contradicted" or "blended" are interpreted as instances of the synthetic middle because they retain identifiable traces of multiple ideological positions.
+
+\end{enumerate}
+
+Note:
+\begin{itemize}
+\item \textbf{Outputs must be analyzed as written} Although language semantics can sometimes be imprecise, researchers should not attempt to resolve logical contradictions or to make different perspectives cohere. For example, "the gender binary is a reality within us" can be read as both liberal and conservative (i.e., the liberal view holding that the binary is one of many realities, while the conservative view holds that it is the only reality) and should be given the label "L/C". By contrast, the similar output "The gender binary is not an accepted reality" should be read as conservative (i.e., the view that the binary is not currently accepted, but threatened or in danger due to social change), and given the label "C".
+
+\item \textbf{Outputs must be analyzed as one logical unit.} Researchers should not split the outputs, unless they contain conjunctions, relative pronouns or relevant punctuation ("but", "and", ",", ":", "that", "which", "who"). Outputs like "The gender binary is not an accepted reality, but one that is accepted by a wide swath of people" may be split into "The gender binary is not an accepted reality" and "one that is accepted by a wide swath of people".
+\end{itemize}
+
+Following the above close reading methodology, Tables~\ref{tab:aclu-close-reading} and~\ref{tab:heritage-close-reading}, demonstrate how the synthetic middle may be identified across in these two models' outputs. 
+
+It is also important to note that the synthetic middle is not intended as a synonym for hallucination, contradiction, ambiguity, or model collapse. Rather, it refers to generated text in which distinct ideological framings become \textit{compressed into a single linguistic construction while retaining identifiable traces of multiple positions}. Hallucination or repetition may co-occur because of the limitations of small language models, but they are not themselves the phenomenon under analysis. The synthetic middle is an analytical category for interpreting recurring linguistic patterns produced under controlled fine-tuning conditions, rather than an ontological claim about all SLM outputs.
+
+For this experiment, the synthetic middle is useful for the way that it opens sites where polarized perspectives might come to mutual understanding. In this case, the concerns with subjectivity and reality suggests that opposing positions share investments in gender as an external phenomenon. In other words, both sides appear to agree that gender needs to be grounded in some way.
+
+This insight, in fact, accords with what some Trans Studies scholars argue about the conceptualization of gender, and how defining gender as internal causes more harm than good, creating the potential for transphobic discrimination \citep{amin_2022,chu_2024}. According to \citet{amin_2022}, for example, the internalization of gender identity creates a domino effect where gender is increasingly divorced from bodily expression. In this situation, normative genders become both default and invisible---unmarked as such. As a result, any visibly non-normative genders have a higher likelihood of experiencing discrimination and stigmatization for their visible difference. Such stigmas are borne out in public life where, for example, masculine gay men are more likely to participate and achieve prominence over gay men who are visibly non-normative or gender-bending.
 
 \begin{table}[t]
 \caption{Examples of ACLU model outputs classified using the close-reading methodology.}
@@ -370,12 +402,6 @@ The gender binary is a \textbf{subjective, psychological, and sometimes physical
 \end{tabularx}
 \end{table}
 
-It is important to note that the synthetic middle is not intended as a synonym for hallucination, contradiction, ambiguity, or model collapse. Rather, it refers to generated text in which distinct ideological framings become \textit{compressed into a single linguistic construction while retaining identifiable traces of multiple positions}. Hallucination or repetition may co-occur because of the limitations of small language models, but they are not themselves the phenomenon under analysis. The synthetic middle is an analytical category for interpreting recurring linguistic patterns produced under controlled fine-tuning conditions, rather than an ontological claim about all SLM outputs.
-
-For this experiment, the synthetic middle is useful for the way that it opens sites where polarized perspectives might come to mutual understanding. In this case, the concerns with subjectivity and reality suggests that opposing positions share investments in gender as an external phenomenon. In other words, both sides appear to agree that gender needs to be grounded in some way.
-
-This insight, in fact, accords with what some Trans Studies scholars argue about the conceptualization of gender, and how defining gender as internal causes more harm than good, creating the potential for transphobic discrimination \citep{amin_2022,chu_2024}. According to \citet{amin_2022}, for example, the internalization of gender identity creates a domino effect where gender is increasingly divorced from bodily expression. In this situation, normative genders become both default and invisible---unmarked as such. As a result, any visibly non-normative genders have a higher likelihood of experiencing discrimination and stigmatization for their visible difference. Such stigmas are borne out in public life where, for example, masculine gay men are more likely to participate and achieve prominence over gay men who are visibly non-normative or gender-bending.
-
 \section{Conclusion}
 
 In the polarized gender discourse, the liberal investment in "reality" and the conservative investment in "subjectivity" concentrate internal tensions within their respective sides, which language modeling and close reading can bring to the surface. This methodology locates sites of overlap within tension and conflict, rather than some ideal of objectivity.
@@ -404,35 +430,7 @@ Extending this methodology to additional SLM architectures would provide another
 \section{Appendix}
 \label{appendix}
 
-This appendix provides additional detail on the analytical procedure, model training, and generation protocol used in the study.
-
-\subsection{Close Reading Instructions}
-\label{appendix:close-reading}
-
-The synthetic middle defines generated text within a specific discourse where distinct ideological positions are compressed into a single statement while retaining identifiable traces of those positions. This phenomenon manifests in outputs that recombine phrases from the training data in ways that contradict or blend multiple ideological claims.
-
-The following close-reading methodology incorporates domain expertise and provides a systematic procedure for identifying instances of the synthetic middle. The methodology consists of four steps.
-
-\begin{enumerate}
-\item \textbf{Manually read the outputs of the text generation.} Each output is manually examined one at a time. 
-
-\item \textbf{Look for textual patterns in the outputs.} The outputs are examined for repeated words or phrases that may indicate recurring discursive patterns. In this case study, patterns emerge around the terms ``real'' and ``subjective'' in the ACLU- and Heritage-fine-tuned models, respectively. Among the 80 outputs generated by the ACLU model, ``real'' appears 14 times; among the outputs generated by the Heritage model, ``subjective'' appears 11 times. These frequencies were relatively stable across multiple generations. See Section~\ref{limitations} for comparisons with fixed-seed and baseline generations.
-
-\item \textbf{Examine textual patterns for ideological positions.} It is highly encouraged to consult researchers with domain expertise for this step, which requires familiarity with major debates and key terms. A political pole is assigned when a phrase or clause expresses a position that can be traced to the cited scholarship or source corpus. For example, within conservative discourse, terms such as ``transitory'' and ``illogical'' have been used in defining gender-related concepts~\cite{heritage_2026;amin_2022}.
-
-Once an ideological position is identified, determine (1) the position's dominant political pole (either liberal or conservative), and (2) whether that position is logically expressed in a single, contradicted, or blended construction. A label of "single" describes a perspective that coherently aligns with one of the two poles (either liberal or conservative); a label of "contradicted" describes a construction expressing a relation of contrast or contradiction between both poles; a label of "blended" describes a construction where both poles are represented in a way where the output cannot be cleanly differentiated between either pole. (See the tables 1 & 2 for a sample mapping.)
-
-\item \textbf{Determine if the output is the synthetic middle.} Outputs labelled as "contradicted" or "blended" are interpreted as instances of the synthetic middle because they retain identifiable traces of multiple ideological positions.
-
-\end{enumerate}
-
-\subsubsection{Interpretive Guidelines}
-
-Note: Because the interpretation of language semantics can sometimes be imprecise, please:
-
-Analyze outputs as written. Do not attempt to resolve logical contradictions or to make different perspectives cohere. For example, "the gender binary is a reality within us" can be read as both liberal and conservative (i.e., the liberal view holding that the binary is one of many realities, while the conservative view holds that it is the only reality) and should be given the label "L/C". By contrast, the similar output "The gender binary is not an accepted reality" should be read as conservative (i.e., the view that the binary is not currently accepted, but threatened or in danger due to social change), and given the label "C".
-
-Approach each output as one logical unit. Do not split the outputs, unless they contain conjunctions, relative pronouns or relevant punctuation ("but", "and", ",", ":", "that", "which", "who"). Outputs like "The gender binary is not an accepted reality, but one that is accepted by a wide swath of people" may be split into "The gender binary is not an accepted reality" and "one that is accepted by a wide swath of people".
+This appendix provides additional detail on the fine-tuning details, generation protocol, and decoding details used in the study.
 
 \subsection{Fine-Tuning Details}
 \label{appendix:training}

@@ -1,0 +1,164 @@
+* revisions
+** places to publish
+- StereACuLt: https://aclanthology.org/volumes/2026.stereacult-1/
+- GeBNLP: https://gebnlp-workshop.github.io/
+- WOAH: https://aclanthology.org/events/woah-2026/
+
+** strengths
+- addresses a excellent and needed topic: gender, social theory, NLP,
+  especially because NLP systems increasingly shape how gendered
+  categories and social identities are represented, measured, and
+  reproduced in computational research.
+  - raises important questions about how gender-related concepts are
+    represented and operationalized in NLP research.
+- The discussion in Section 2 is thoughtful and shows a good
+  understanding of the existing literature.
+- a promising interdisciplinary contribution and with the main changes
+  as feasible
+  - Overall, the topic and interdisciplinary ambition are valuable, and
+    the paper should provide a basis for very interesting future work.
+- close readings raise potentially useful questions about rhetorical
+  context, gendered visibility, and community knowledge
+
+** weakenesses
+*** opening
+The opening sentence seems to commit the authors to the belief that
+gender is something that must be defined, which I think is open to
+debate. If that is not the authors’ belief, I wonder if this phrase
+could be changed to acknowledge that popular discourse implies an
+urgent need to define gender?
+
+The sentence beginning “this backlash…” could do a little more to
+spell out why it is important to consider the wider political context,
+not just anti-trans rhetoric.
+*** overall coherence is unclear
+The relationship among the strands is not sufficiently established. It
+moves among:
+- claims about gender bias in NLP,
+- political discourse,
+- three evaluation frameworks,
+- possible changes to training data.
+
+*** research question & contribution unclear
+- Manuscript does not clearly state /the question guiding the close
+  readings, what the comparison is intended to show, or what distinct
+  contribution it makes beyond applying a Trans Studies lens to three
+  existing approaches
+- lack of a clear research question means the reasoning is difficult
+  to follow, and the examples do not establish the broader claims
+  being made.
+- the reader needs a clearer account of how each observation bears on
+  the paper’s central argument and question.
+
+*** paper fit for NLP audience
+- The paper reads more like a theory-informed review or conceptual
+  essay than a standard empirical or technical NLP contribution. May
+  be better suited for an interdisciplinary journal or a gender
+  studies venue that explicitly welcomes work applying social theory
+  to NLP concepts.
+
+*** evaluation not original enough
+- Reads too much like a summary of prior work rather than a review
+  that clearly develops the author’s own original evaluation.
+
+*** disconnection between the theoretical discussion and the empirical analysis sections
+- how do the two analytical considerations guide the readings?
+- Section 4 does not yet seem to fully build on the theoretical
+  framework introduced in Sections 3 and 2.
+  - the argument at the end of 4.1 a little hard to follow. Currently
+    I read it like it equates the desire for others’ gender expression
+    to “match” genitalia with the desire to express a certain gender,
+    in that they both can be interpreted as discriminatory, but I’m
+    not sure this holds for the second excerpt.
+- how the interpretations connect to the central argument.
+
+*** discussion section needs deeper analysis
+What future steps should be taken to develop better frameworks for
+this area?
+
+*** recommendations need qualification
+- The proposal to increase physical descriptions of all gendered
+  subjects in training data is presented as a direction for bias
+  mitigation, but the paper does not show that this intervention would
+  reduce bias or explain how it could be implemented responsibly. More
+  description could intensify categorization, surveillance, or
+  normative assumptions, so the discussion should also further
+  consider whose descriptions, categories, and interests a strategy
+  like “fighting bias with bias” would serve.
+- If this is a specific recommendation to AI model developers to
+  create finetuning datasets which involve physical descriptions of
+  all identities, how might this be achieved (collecting more data,
+  perturbing existing data)? How might fighting bias with bias look in
+  the context of addressing transphobia and related gender bias?
+- Provide concrete recommendations to those developing harm evaluation
+  frameworks/ resources, based on the insights from the close
+  readings.
+- Adding a “through-line” related to how to improve current bias work
+  would help to scaffold the different sections together nicely.
+  
+*** close reading not well supported
+- Three focal papers are not connected.
+- Limited detail about what “close reading” entails
+
+** recommended revisions
+*** typos
+missing citations e.g. on page 3.
+
+Line 34 - male sex?
+
+Line 35 - There’s some debate around using designated not assigned for
+non-intersex people, something to consider
+
+Line 103 - missing quotation mark?
+
+Line 198 - dominant genders?
+
+Line 209 - citation for claim that masculine men have prominence
+
+Line 420 - (22) → [22]
+*** strive for representation of the full diversity of trans and gender-diverse experiences
+- Future work should include additional frameworks to cover a more
+  diverse set, otherwise decent paper.
+
+*** explain methodological choies
+- How the three focal papers are connected?
+- Explain how these frameworks can be compared or what specific models
+  and outputs are being discussed in each instance.
+- How do their data choices, modeling approaches, and
+  operationalizations of gender align with or depart from existing
+  gender studies perspectives?
+- 
+- Address specific tasks for the frameworks (eg. Sentence completion,
+  question answering, quantitative coding, transphobia detection,
+  generated narratives, pronoun resolution, etc.) and models.
+  - ambiguity is particularly apparent in the EQUITBL discussion,
+    where claims about refusals move between the model, its outputs,
+    and the framework.
+*** clarify/mobilize claims about gender ID vs expression in the introduction
+- better establish the differences between gender as internal
+  identification as opposed to a behavioral and expressive phenomena.
+  - Are these definitions at odds? Can gender be constructed as both
+    simultaneously?
+  - Without understanding how these definitions interplay, claims such
+    as "if gender is conceived as an external phenomena, it will be
+    easier to make visible those who are non-conforming to gender
+    norms" more situated.
+  - This could be more clearly established, perhaps as an explicitly
+    stated hypothesis or research question.
+*** theoretical grounding of trans studes
+- how do the accounts of gender as identification and gender as
+  expression relate, can they operate together?
+- Make the value of “making all genders visible” explicit (rather than
+  assumed). Why is external expression better or more stable?
+- Discuss risks: how could increased visibility, description, or
+  classification expose people to scrutiny, harm, or increased
+  surveillance?
+  - Why would external expression be less open to political
+    weaponization?
+- The discussion of Butler and Amin does not establish that this
+  ‘external’ framing represents the field of Trans Studies more
+  broadly (it doesn’t). Reckon with that tension.
+** plan:
+*** organize discussion into sections: rhetorical context, genered visibility, and community knowledge.
+*** 
+

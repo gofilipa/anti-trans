@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2025.2.10)  22 OCT 2026 14:47
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2025.2.10)  3 NOV 2026 14:21
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1011,15 +1011,30 @@ r/local/texlive/2024/texmf-dist/fonts/enc/dvips/libertine/lbtn_76gpa5.enc}{/usr
 /local/texlive/2024/texmf-dist/fonts/enc/dvips/libertine/lbtn_25tcsq.enc}{/usr/
 local/texlive/2024/texmf-dist/fonts/enc/dvips/libertine/lbtn_naooyc.enc}{/usr/l
 ocal/texlive/2024/texmf-dist/fonts/enc/dvips/libertine/lbtn_nh77jq.enc}{/usr/lo
-cal/texlive/2024/texmf-dist/fonts/enc/dvips/libertine/lbtn_7grukw.enc}] [2.2] [
-3.3]
+cal/texlive/2024/texmf-dist/fonts/enc/dvips/libertine/lbtn_7grukw.enc}]
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
+(Font)              scaled to size 9.0pt on input line 77.
+ [2.2] [3.3]
 [4.4] [5.5]
-LaTeX Font Info:    Font shape `T1/LinuxBiolinumT-TLF/m/n' will be
-(Font)              scaled to size 8.0pt on input line 278.
+./facct-slms.tex:288: Misplaced alignment tab character &.
+l.288 ... between either pole. (See the tables 1 &
+                                                   2 for a sample mapping.)
+? 
+
+Underfull \vbox (badness 2443) has occurred while \output is active []
+
  [6.6]
-Underfull \vbox (badness 6461) has occurred while \output is active []
+LaTeX Font Info:    Font shape `OT1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 9.0pt on input line 296.
+LaTeX Font Info:    Font shape `T1/LinuxBiolinumT-TLF/m/n' will be
+(Font)              scaled to size 8.0pt on input line 310.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [7.7]
+Underfull \vbox (badness 2762) has occurred while \output is active []
+
+ [8.8]
 (./facct-slms.bbl
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
 (Font)              scaled to size 7.0pt on input line 70.
@@ -1056,7 +1071,7 @@ LaTeX Info: Redefining \tempurl on input line 177.
 LaTeX Info: Redefining \tempurl on input line 196.
 LaTeX Info: Redefining \tempurl on input line 208.
 LaTeX Info: Redefining \tempurl on input line 228.
-[8.8]
+[9.9]
 LaTeX Info: Redefining \tempurl on input line 260.
 LaTeX Info: Redefining \tempurl on input line 272.
 LaTeX Info: Redefining \tempurl on input line 284.
@@ -1068,53 +1083,35 @@ LaTeX Info: Redefining \tempurl on input line 409.
 LaTeX Info: Redefining \tempurl on input line 422.
 LaTeX Info: Redefining \tempurl on input line 437.
 )
-LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
-(Font)              scaled to size 9.0pt on input line 417.
- [9.9]
-
-Package natbib Warning: Citation `heritage_2026;amin_2022' on page 10 undefined
- on input line 421.
-
-./facct-slms.tex:423: Misplaced alignment tab character &.
-l.423 ... between either pole. (See the tables 1 &
-                                                   2 for a sample mapping.)
-? 
-LaTeX Font Info:    Font shape `T1/LinuxBiolinumT-TLF/m/it' will be
-(Font)              scaled to size 9.0pt on input line 431.
-LaTeX Font Info:    Trying to load font information for T1+zi4 on input line 44
-0.
-(/usr/local/texlive/2024/texmf-dist/tex/latex/inconsolata/t1zi4.fd
+LaTeX Font Info:    Trying to load font information for T1+zi4 on input line 43
+8.
+ (/usr/local/texlive/2024/texmf-dist/tex/latex/inconsolata/t1zi4.fd
 File: t1zi4.fd 2018/01/14 T1/zi4 (Inconsolata)
 )
 LaTeX Font Info:    Font shape `T1/zi4/m/n' will be
-(Font)              scaled to size 9.0pt on input line 440.
+(Font)              scaled to size 9.0pt on input line 438.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `zi4' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Font shape `OT1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 9.0pt on input line 446.
- [10.10{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/inconsolata/i4-t1-4.
-enc}]
-LaTeX Font Info:    Trying to load font information for TS1+zi4 on input line 5
-15.
 
-(/usr/local/texlive/2024/texmf-dist/tex/latex/inconsolata/ts1zi4.fd
+[10.10{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/inconsolata/i4-t1-4.e
+nc}]
+LaTeX Font Info:    Trying to load font information for TS1+zi4 on input line 5
+13.
+ (/usr/local/texlive/2024/texmf-dist/tex/latex/inconsolata/ts1zi4.fd
 File: ts1zi4.fd 2018/01/14 TS1/zi4 (Inconsolata)
 )
 LaTeX Font Info:    Font shape `TS1/zi4/m/n' will be
-(Font)              scaled to size 9.0pt on input line 515.
+(Font)              scaled to size 9.0pt on input line 513.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `zi4' (encoding: TS1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [11.11{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/libertine/lbtn_oexx6
-f.enc}{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/inconsolata/i4-ts1.en
-c}]
 
-Package natbib Warning: There were undefined citations.
-
-(/usr/local/texlive/2024/texmf-dist/tex/generic/stringenc/se-pdfdoc.def
+[11.11{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/libertine/lbtn_oexx6f
+.enc}{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/inconsolata/i4-ts1.enc
+}] (/usr/local/texlive/2024/texmf-dist/tex/generic/stringenc/se-pdfdoc.def
 File: se-pdfdoc.def 2019/11/29 v1.12 stringenc: PDFDocEncoding
 )
 (/usr/local/texlive/2024/texmf-dist/tex/generic/stringenc/se-utf8.def
@@ -1126,30 +1123,29 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-02-20>
  ***********
 Package rerunfilecheck Info: File `facct-slms.out' has not changed.
-(rerunfilecheck)             Checksum: 20A05570CF4488D91B9A2070CDF65C6C;2223.
+(rerunfilecheck)             Checksum: 7BC4E6E1CEC6111A3785EF77E6E6E088;2005.
  ) 
 Here is how much of TeX's memory you used:
- 21389 strings out of 474116
- 345805 string characters out of 5743682
- 1955187 words of memory out of 5000000
- 42701 multiletter control sequences out of 15000+600000
- 719267 words of font info for 390 fonts, out of 8000000 for 9000
+ 21373 strings out of 474116
+ 345405 string characters out of 5743682
+ 1956187 words of memory out of 5000000
+ 42696 multiletter control sequences out of 15000+600000
+ 712937 words of font info for 384 fonts, out of 8000000 for 9000
  1302 hyphenation exceptions out of 8191
- 90i,17n,131p,1088b,733s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,17n,131p,1088b,735s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/inconsolata/Inconsolat
 a-zi4r.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/newtx/Liberti
 neMathMI.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/libertine/L
 inBiolinumT.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/libertin
 e/LinBiolinumTB.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/libe
-rtine/LinBiolinumTI.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/
-libertine/LinLibertineT.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/pub
-lic/libertine/LinLibertineTB.pfb></usr/local/texlive/2024/texmf-dist/fonts/type
-1/public/libertine/LinLibertineTI.pfb></usr/local/texlive/2024/texmf-dist/fonts
-/type1/public/newtx/txsys.pfb>
-Output written on facct-slms.pdf (12 pages, 481365 bytes).
+rtine/LinLibertineT.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/
+libertine/LinLibertineTB.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/pu
+blic/libertine/LinLibertineTI.pfb></usr/local/texlive/2024/texmf-dist/fonts/typ
+e1/public/newtx/txsys.pfb>
+Output written on facct-slms.pdf (12 pages, 448651 bytes).
 PDF statistics:
- 305 PDF objects out of 1000 (max. 8388607)
- 264 compressed objects within 3 object streams
+ 297 PDF objects out of 1000 (max. 8388607)
+ 258 compressed objects within 3 object streams
  64 named destinations out of 1000 (max. 500000)
- 89225 words of extra memory for PDF output out of 106986 (max. 10000000)
+ 85121 words of extra memory for PDF output out of 89155 (max. 10000000)
 
